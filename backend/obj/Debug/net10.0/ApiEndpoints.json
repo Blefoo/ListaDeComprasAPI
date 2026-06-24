@@ -1,0 +1,80 @@
+[
+  {
+    "ContainingType": "ListaDeCompras.Controllers.ProdutosController",
+    "Method": "DeleteProduto",
+    "RelativePath": "api/Produtos/DeletarProduto",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ListaDeCompras.Controllers.ProdutosController",
+    "Method": "EditarProduto",
+    "RelativePath": "api/Produtos/EditarProduto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ListaDeCompras.Models.Produtos",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ListaDeCompras.Controllers.ProdutosController",
+    "Method": "ListarProduto",
+    "RelativePath": "api/Produtos/ListarProduto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ListaDeCompras.Models.Produtos, ListaDeCompras, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ListaDeCompras.Controllers.ProdutosController",
+    "Method": "SalvarProduto",
+    "RelativePath": "api/Produtos/SalvarProduto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "produtos",
+        "Type": "ListaDeCompras.Models.Produtos",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

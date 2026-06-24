@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|c:\\users\\bruno\\desktop\\bl\\cursos\\curso rafael ferreira\\backend\\listadecompras\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|c:\\users\\bruno\\desktop\\bl\\cursos\\curso rafael ferreira\\backend\\listadecompras\\backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|c:\\users\\bruno\\desktop\\bl\\cursos\\curso rafael ferreira\\backend\\listadecompras\\backend\\models\\repository\\produtosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|solutionrelative:models\\repository\\produtosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|c:\\users\\bruno\\desktop\\bl\\cursos\\curso rafael ferreira\\backend\\listadecompras\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|c:\\users\\bruno\\desktop\\bl\\cursos\\curso rafael ferreira\\backend\\listadecompras\\backend\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|solutionrelative:controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|c:\\users\\bruno\\desktop\\bl\\cursos\\curso rafael ferreira\\backend\\listadecompras\\backend\\models\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2F2C3D5-6582-12DC-9D9A-620C21F3C5BA}|ListaDeCompras.csproj|solutionrelative:models\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-24T21:21:13.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-24T21:14:53.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T20:48:30.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutosRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Models\\Repository\\ProdutosRepository.cs",
+              "RelativeDocumentMoniker": "Models\\Repository\\ProdutosRepository.cs",
+              "ToolTip": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Models\\Repository\\ProdutosRepository.cs",
+              "RelativeToolTip": "Models\\Repository\\ProdutosRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T17:43:46.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T17:37:48.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Produtos.cs",
+              "DocumentMoniker": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Models\\Produtos.cs",
+              "RelativeDocumentMoniker": "Models\\Produtos.cs",
+              "ToolTip": "C:\\Users\\bruno\\Desktop\\BL\\Cursos\\Curso Rafael Ferreira\\BackEnd\\ListaDeCompras\\backend\\Models\\Produtos.cs",
+              "RelativeToolTip": "Models\\Produtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T17:27:56.495Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
